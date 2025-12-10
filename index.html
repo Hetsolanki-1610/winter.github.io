@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Winter Sweater Store</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+    <style>
+        .hero {
+            background: linear-gradient(to right, #f8fafc, #e2e8f0);
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+
+            <!-- Logo + Name -->
+            <div class="flex items-center gap-">
+                <img src="image/White and Grey Elegant Minimalistic Fashion Clothing Logo.png" alt="Clothes Season Logo"
+                    class="w-15 h-10 object-contain">
+                <h1 class="text-2xl font-bold">Clothes Season</h1>
+            </div>
+
+            <button class="bg-black text-white px-5 py-2 rounded-full">Shop Now</button>
+        </div>
+    </header>
+
+
+    <!-- Hero Banner -->
+    <section class="hero py-14 ">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+            <div data-aos="fade-right">
+                <h2 class="text-4xl font-bold mb-4">Winter Special Sweaters</h2>
+                <p class="text-lg mb-6">Best quality winter sweaters at amazing prices.</p>
+                <a href="#products" class="bg-black text-white px-6 py-3 rounded-full inline-block">
+                    Explore Collection
+                </a>
+            </div>
+
+            <img src="image/Black and White Winter Collection Fashion Facebook Post (1).png"
+                class="rounded-xl shadow-xl w-full md:w-[550px]" />
+        </div>
+    </section>
+
+
+
+<!-- Category Buttons Only -->
+<div class="flex justify-center gap-3 mb-10 flex-wrap">
+    <button class="bg-gray-200 text-black px-5 py-2 rounded-full hover:bg-gray-300 transition" onclick="window.location.href='hoodies.html'">
+        Hoodies
+    </button>
+
+    <button class="bg-gray-200 text-black px-5 py-2 rounded-full hover:bg-gray-300 transition" onclick="window.location.href='Denim.html'">
+        Denim Jackets
+    </button>
+
+    <button class="bg-gray-200 text-black px-5 py-2 rounded-full hover:bg-gray-300 transition">
+        Trench / Cotton Jackets
+    </button>
+</div>
+
+    <!-- Products Section -->
+    <section id="products" class="max-w-7xl mx-auto px-4 py-6">
+        <h2 class="text-3xl font-bold text-center mb-10">Trending Sweaters</h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            
+
+            <!-- Product 1 -->
+            <div class="bg-white border rounded-2xl shadow-lg p-4 hover:scale-105 transition">
+                <img src="https://images-cdn.ubuy.co.in/65387a8e9a174823154cd84d-tacvasen-men-39-s-winter-jacket-with.jpg" class="w-full h-[180px] md:h-[250px] object-contain object-center rounded-lg" />
+                <h3 class="text-lg font-semibold mt-3">Classic Wool Sweater</h3>
+                <p class="text-gray-600">₹999</p>
+                <a href="YOUR_AFFILIATE_LINK" target="_blank"
+                    class="block text-center bg-black text-white py-2 mt-3 rounded-full">Buy Now</a>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="bg-white border rounded-2xl shadow-lg p-4 hover:scale-105 transition">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/b/2/b2b2dbeTBM11BLACK1_1.jpg?tr=w-512" class="w-full h-[180px] md:h-[250px] object-contain object-center    rounded-lg" />
+                <h3 class="text-lg font-semibold mt-3">Men Stylish Sweater</h3>
+                <p class="text-gray-600">₹1199</p>
+                <a href="YOUR_AFFILIATE_LINK" target="_blank"
+                    class="block text-center bg-black text-white py-2 mt-3 rounded-full">Buy Now</a>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="bg-white border rounded-2xl shadow-lg p-4 hover:scale-105 transition">
+                <img src="https://image.made-in-china.com/2f0j00ZYkcNiAPyvgn/Fox-Fur-Coat-Men-Bomber-Jacket-Winter-Warm-Jackets-with-Hood-Thickened-Outerwear-Overcoat-Winsbreakers.webp" class="w-full h-[180px] md:h-[250px] object-contain object-center rounded-lg" />
+                <h3 class="text-lg font-semibold mt-3">Warm Neck Sweater</h3>
+                <p class="text-gray-600">₹899</p>
+                <a href="YOUR_AFFILIATE_LINK" target="_blank"
+                    class="block text-center bg-black text-white py-2 mt-3 rounded-full">Buy Now</a>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="bg-white border rounded-2xl shadow-lg p-4 hover:scale-105 transition">
+                <img src="https://cpimg.tistatic.com/07712501/b/4/Men-Winter-Jackets.jpg" class="w-full h-[180px] md:h-[250px] object-contain object-center rounded-lg" />
+                <h3 class="text-lg font-semibold mt-3">Winter Hoodie Style</h3>
+                <p class="text-gray-600">₹1399</p>
+                <a href="YOUR_AFFILIATE_LINK" target="_blank"
+                    class="block text-center bg-black text-white py-2 mt-3 rounded-full">Buy Now</a>
+            </div>
+
+            <div class="bg-white border rounded-2xl shadow-lg p-4 hover:scale-105 transition">
+                <img src="https://cpimg.tistatic.com/07712501/b/4/Men-Winter-Jackets.jpg" class="w-full h-[180px] md:h-[250px] object-contain object-center rounded-lg" />
+                <h3 class="text-lg font-semibold mt-3">Winter Hoodie Style</h3>
+                <p class="text-gray-600">₹1399</p>
+                <a href="YOUR_AFFILIATE_LINK" target="_blank"
+                    class="block text-center bg-black text-white py-2 mt-3 rounded-full">Buy Now</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Offer Banner -->
+    <section class="bg-black text-white py-7 sm:py-12">
+        <div
+            class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 sm:gap-6 text-center md:text-left">
+
+            <h2 class="text-xl sm:text-2xl md:text-3xl font-bold leading-tight">
+                🔥 Winter Sale – Flat 50% OFF
+            </h2>
+
+            <button class="bg-white text-black px-4 py-2 sm:px-6 sm:py-3 rounded-full text-sm sm:text-base">
+                Shop Now
+            </button>
+
+        </div>
+    </section>
+
+    <!-- Video Section -->
+   <section class="max-w-7xl mx-auto px-4 py-10">
+    <div class="flex flex-col md:flex-row items-center gap-8">
+        
+        <!-- Text Side -->
+        <div class="w-full md:w-1/2 text-center md:text-left">
+            <h2 class="text-3xl font-bold mb-3">Winter Collection</h2>
+            <p class="text-gray-600 text-lg">
+                Discover premium winter wear with stylish designs and warm comfort for your daily fashion needs.
+            </p>
+        </div>
+        <!-- Video -->
+        <div class="w-full md:w-1/2 flex justify-center">
+            <video class="w-full h-[190px] md:h-[320px] rounded-xl shadow-lg"
+                muted playsinline loop autoplay preload>
+                <source src="video/Blue White Winter Collection Promotion Video.mp4" type="video/mp4" />
+            </video>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-gray-600">
+        <p>© 2025 Winter Sweater Affiliate Store</p>
+    </footer>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+
+</html>
