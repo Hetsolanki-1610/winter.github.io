@@ -2,175 +2,970 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Winter Sweater Store</title>
-
-    <!-- Tailwind CDN -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REVIEWBETTINGAPPS</title>
     <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- AOS Animation -->
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
-        .hero {
-            background: linear-gradient(to right, #f8fafc, #e2e8f0);
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .tg-ribbon {
+            position: absolute;
+            top: 11px;
+            left: -34px;
+            width: 130px;
+            transform: rotate(-45deg);
+            text-align: center;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            color: #fff;
+            padding: 3px 0;
+            z-index: 10;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, .3);
+            background: linear-gradient(90deg, #ff5252, #d60000);
+        }
+
+        .tg-ribbon.tg-ribbon-right {
+            left: auto;
+            right: -34px;
+            transform: rotate(45deg);
+        }
+
+        .tg-img-box {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, .12);
+        }
+
+        .tg-img-box img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        #trendingGamesGrid a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .marquee-text {
+            display: inline-flex;
+            align-items: center;
+            gap: 70px;
+            white-space: nowrap;
+            animation: marquee 18s linear infinite;
+        }
+
+        .marquee-text:hover {
+            
+        }
+
+        .marquee-text span {
+            font-size: 28px;
+            font-weight: 700;
+            color: #d1d5db;
+            transition: 0.3s;
+        }
+
+        .marquee-text span:hover {
+            color: #fbbf24;
+        }
+
+        @keyframes marquee {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        
+        @media (max-width: 768px) {
+            .marquee-text {
+                gap: 45px;
+                animation-duration: 14s;
+            }
+
+            .marquee-text span {
+                color: #16a34a;
+                font-size: 22px;
+            }
+        }
+
+    
+        @media (max-width: 480px) {
+            .marquee-text {
+                gap: 35px;
+                animation-duration: 10s;
+            }
+
+            .marquee-text span {
+                color: #16a34a; 
+                font-size: 18px;
+            }
         }
     </style>
 </head>
 
-<body class="bg-white text-gray-800">
+<body class="bg-white text-black font-sans">
 
-    <!-- Header -->
-    <header class="bg-white shadow sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
 
-            <!-- Logo + Name -->
-            <div class="flex items-center gap-">
-                <img src="image/White and Grey Elegant Minimalistic Fashion Clothing Logo.png" alt="Clothes Season Logo"
-                    class="w-15 h-10 object-contain">
-                <h1 class="text-2xl font-bold">Clothes Season</h1>
+
+    
+    <nav
+        class="fixed bottom-0 left-0 z-50 grid w-full grid-cols-5 border-t border-[#315b37] bg-[#03210e] shadow-[0_-4px_15px_rgba(0,0,0,0.35)] md:hidden">
+
+  
+        <a href="#home"
+            class="flex flex-col items-center justify-center gap-1 border-r border-[#315b37] bg-[#075321] py-2 text-[9px] font-medium text-[#ffbf22]">
+            <i class="fa-solid fa-house text-lg"></i>
+            <span>Home</span>
+        </a>
+
+     
+        <a href="#apps"
+            class="flex flex-col items-center justify-center gap-1 border-r border-[#315b37] py-2 text-[9px] text-white hover:bg-[#0b4b1e] transition">
+            <i class="fa-solid fa-gamepad text-lg"></i>
+            <span>All Games</span>
+        </a>
+
+      
+        <a href="#rummy"
+            class="flex flex-col items-center justify-center gap-1 border-r border-[#315b37] py-2 text-[9px] text-white hover:bg-[#0b4b1e] transition">
+            <i class="fa-solid fa-diamond text-lg"></i>
+            <span>Rummy Apps</span>
+        </a>
+
+       
+        <a href="#offers"
+            class="flex flex-col items-center justify-center gap-1 border-r border-[#315b37] py-2 text-[9px] text-white hover:bg-[#0b4b1e] transition">
+            <i class="fa-solid fa-gift text-lg"></i>
+            <span>Bonus</span>
+        </a>
+
+       
+        <a href="#contact"
+            class="flex flex-col items-center justify-center gap-1 py-2 text-[9px] text-white hover:bg-[#0b4b1e] transition">
+            <i class="fa-solid fa-envelope text-lg"></i>
+            <span>Contact</span>
+        </a>
+
+    </nav>
+
+
+
+    <nav class="fixed top-0 z-50 w-full bg-black">
+
+ 
+        <section class="w-full border-b border-[#345237] bg-[#021a0b]">
+            <div class="mx-auto flex min-h-[40px] max-w-7xl items-center justify-between px-3 py-1.5 md:px-8">
+
+                <div class="flex items-center gap-2 text-[10px] text-white sm:text-sm">
+                    <span class="text-sm">🎁</span>
+                    <span class="font-medium">Exclusive Bonus &amp; Offers</span>
+                    <span class="font-bold text-[#d7a92a]">|</span>
+                    <span class="font-bold text-[#e4b52f]">100% Safe</span>
+                    <span class="hidden text-gray-300 sm:inline">&amp; Trusted</span>
+                </div>
+
+                <a href="https://t.me/your_username" target="_blank"
+                    class="ml-2 flex shrink-0 items-center gap-1 rounded-full bg-[#087c32] px-3 py-1.5 text-[10px] font-semibold text-white transition hover:bg-[#0a943d] sm:gap-2 sm:px-5 sm:text-sm">
+                    <span>➤</span>
+                    <span>Join Telegram</span>
+                </a>
+
+            </div>
+        </section>
+
+      
+        <div class="border-b border-[#234421] bg-black">
+            <div class="mx-auto flex h-[70px] max-w-7xl items-center justify-between px-4 md:h-[82px] md:px-8">
+
+            
+                <button id="menuBtn"
+                    class="flex h-11 w-11 items-center justify-center rounded-lg text-white transition hover:bg-[#112313]"
+                    aria-label="Open menu">
+                    <svg class="h-8 w-8" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+
+                <a href="/" class="flex flex-1 items-center justify-center gap-2 md:justify-start">
+
+
+                    <div class=" leading-none sm:block">
+                        <h1 class="text-xl font-extrabold tracking-tight text-white md:text-2xl">
+                            REVIEWBETTING<span class="text-[#e8ad22]">APPS</span>
+                        </h1>
+                        <p class="mt-1 text-[10px] font-bold tracking-wide text-gray-200 md:text-xs">
+                            YONO GAMES &amp; RUMMY APPS REVIEW
+                        </p>
+                    </div>
+                </a>
+
+                <button
+                    class="flex h-11 w-11 items-center justify-center rounded-xl border-2 border-[#bd8915] text-white transition hover:bg-[#152a16] md:h-14 md:w-14 md:rounded-2xl"
+                    aria-label="Search">
+                    <svg class="h-6 w-6 md:h-7 md:w-7" fill="none" stroke="currentColor" stroke-width="3"
+                        viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="6"></circle>
+                        <path stroke-linecap="round" d="m16 16 4 4"></path>
+                    </svg>
+                </button>
+
+            </div>
+        </div>
+
+       
+        <div id="mobileMenu" class="hidden border-b border-[#234421] bg-[#061006] px-5 py-3">
+            <a href="#home" class="block py-3 text-white hover:text-[#e8ad22]">Home</a>
+            <a href="#apps" class="block py-3 text-white hover:text-[#e8ad22]">Apps</a>
+            <a href="#offers" class="block py-3 text-white hover:text-[#e8ad22]">Offers</a>
+            <a href="#contact" class="block py-3 text-white hover:text-[#e8ad22]">Contact</a>
+        </div>
+    </nav>
+
+
+
+  
+
+
+    <section id="home" class="mt-[110px] md:mt-[122px]">
+        <img src="baner/Gemini_Generated_Image_qezxsmqezxsmqezx.png" alt="Shoes Banner"
+            class="h-[150px] w-full object-cover object-center md:h-[320px]">
+    </section>
+
+    <section class="py-10 overflow-hidden bg-[#fff]  ">
+        <p class="mb-6 text-center text-sm text-black">
+            Over 50+ BETTINGAPPS TRUST US
+        </p>
+
+        <div class="overflow-hidden whitespace-nowrap ">
+            <div class="marquee-text ">
+                <span>Rummy</span>
+                <span>Teen Patti</span>
+                <span>Poker</span>
+                <span>Andar Bahar</span>
+                <span>Dragon Tiger</span>
+                <span>Aviator</span>
+                <span>Crash</span>
+                <span>Lucky 7</span>
+                <span>Slots</span>
+                <span>Roulette</span>
+
+                
+                <span>Rummy</span>
+                <span>Teen Patti</span>
+                <span>Poker</span>
+                <span>Andar Bahar</span>
+                <span>Dragon Tiger</span>
+                <span>Aviator</span>
+                <span>Crash</span>
+                <span>Lucky 7</span>
+                <span>Slots</span>
+                <span>Roulette</span>
+            </div>
+        </div>
+    </section>
+    <!-- 
+    🔹 Hero Banner
+    <section id="home" class="mt-[70px]">
+        <div class="relative overflow-hidden w-full h-[170px] md:h-[420px]">
+            <div id="slider" class="flex transition-transform duration-700">
+                <img src="baner/Gemini_Generated_Image_p2qfh3p2qfh3p2qf.png"
+                    class="min-w-full h-[120px] md:h-[350px] object-cover">
+                <img src="baner/h1.png" class="min-w-full h-[120px] md:h-[350px] object-cover">
+                <img src="baner/Gemini_Generated_Image_p2qfh3p2qfh3p2qf.png"
+                    class="min-w-full h-[120px] md:h-[350px] object-cover">
+            </div>
+        </div>
+    </section> -->
+
+    <section class="relative z-10 mx-auto -mt- w-[94%] max-w-6xl rounded-2xl bg-white p-4 shadow-xl md:-mt- md:p-">
+
+    
+        <div class="grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-0 sm:divide-x sm:divide-gray-200">
+
+            <div class="flex items-center gap-3 rounded-xl bg-green-50 p-3 sm:justify-center sm:bg-transparent md:py-4">
+                <div
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#087d32] text-xl text-white">
+                    🛡
+                </div>
+                <div>
+                    <p class="text-lg font-bold leading-none text-[#087d32]">100+</p>
+                    <p class="mt-1 text-[10px] font-medium text-gray-500">TRUSTED APPS</p>
+                </div>
             </div>
 
-            <button class="bg-black text-white px-5 py-2 rounded-full">Shop Now</button>
+            <div class="flex items-center gap-3 rounded-xl bg-green-50 p-3 sm:justify-center sm:bg-transparent md:py-4">
+                <div
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#087d32] text-xl text-white">
+                    🎁
+                </div>
+                <div>
+                    <p class="text-lg font-bold leading-none text-[#087d32]">₹500+</p>
+                    <p class="mt-1 text-[10px] font-medium text-gray-500">BONUS OFFERS</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3 rounded-xl bg-green-50 p-3 sm:justify-center sm:bg-transparent md:py-4">
+                <div
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#087d32] text-xl text-white">
+                    ⏱
+                </div>
+                <div>
+                    <p class="text-lg font-bold leading-none text-[#087d32]">24/7</p>
+                    <p class="mt-1 text-[10px] font-medium text-gray-500">UPDATES</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3 rounded-xl bg-green-50 p-3 sm:justify-center sm:bg-transparent md:py-4">
+                <div
+                    class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#087d32] text-xl text-white">
+                    🔒
+                </div>
+                <div>
+                    <p class="text-lg font-bold leading-none text-[#087d32]">100%</p>
+                    <p class="mt-1 text-[10px] font-medium text-gray-500">SAFE &amp; SECURE</p>
+                </div>
+            </div>
         </div>
-    </header>
+
+       
+        <form
+            class="mt-5 flex h-14 overflow-hidden rounded-full border-2 border-[#dfab2d] bg-white shadow-[0_3px_12px_rgba(223,171,45,0.28)]">
+            <div class="flex flex-1 items-center gap-3 px-4 md:px-6">
+                <span class="text-xl text-gray-400">⌕</span>
+                <input type="search" placeholder="Search your favorite game..."
+                    class="min-w-0 flex-1 bg-transparent text-sm text-gray-700 outline-none placeholder:text-gray-400 md:text-base">
+            </div>
+
+            <button type="submit"
+                class="m-1 rounded-full bg-[#087d32] px-5 text-sm font-semibold text-white transition hover:bg-[#056327] sm:px-10">
+                Search
+            </button>
+        </form>
+
+    </section>
+
+    
+    <section class="max-w-6xl mx-auto px-4 py-8 bg-white">
+
+        <div class="flex items-center justify-between mb-5">
+            <h2 class="flex items-center gap-2 text-xl md:text-2xl font-extrabold text-gray-900">
+                TRENDING GAMES <span class="text-xl">🔥</span>
+            </h2>
+            <a href="#"
+                class="flex items-center gap-1 text-sm md:text-base font-semibold text-teal-600 hover:text-teal-700 transition-colors">
+                View All <i class="fa-solid fa-chevron-right text-xs"></i>
+            </a>
+        </div>
+
+        <div id="trendingGamesGrid" class="grid grid-cols-4 md:grid-cols-4 lg:grid-cols-5 gap-3 md:gap-5">
+
+        
+            <a href="#" class="flex flex-col items-center text-center group cursor-pointer">
+                <div
+                    class="tg-img-box transition-transform duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
+                
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSctY2lIylrSSO2gCQyBw4vwiEKXCu4pA3CBkbu8sgsqw&s=10"
+                        alt="Max Rummy" width="400" height="400" loading="lazy">
+                </div>
+                <p
+                    class="mt-2 text-xs md:text-sm font-semibold text-gray-800 truncate w-full group-hover:text-teal-600">
+                    Ind Club Best Yono Game </p>
+                <div class="flex items-center justify-center gap-0.5 text-amber-400 mt-0.5">
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star-half-stroke text-[11px]"></i>
+                </div>
+            </a>
 
 
-    <!-- Hero Banner -->
-    <section class="hero py-14 ">
-        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
-            <div data-aos="fade-right">
-                <h2 class="text-4xl font-bold mb-4">Winter Special Sweaters</h2>
-                <p class="text-lg mb-6">Best quality winter sweaters at amazing prices.</p>
-                <a href="#products" class="bg-black text-white px-6 py-3 rounded-full inline-block">
-                    Explore Collection
+            <a href="https://d19hrbafk6xe5y.cloudfront.net/indclub_freecash.apk"
+                class="flex flex-col items-center text-center group cursor-pointer">
+                <div
+                    class="tg-img-box transition-transform duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBhek7V_VSVL0svi5fNKpepYb9q_1FTWal4OzR9nL2gQ&s=10"
+                        alt="Rummy Noble" width="400" height="400" loading="lazy">
+                </div>
+                <p
+                    class="mt-2 text-xs md:text-sm font-semibold text-gray-800 truncate w-full group-hover:text-teal-600">
+                    DiwaTop Yono Game Review</p>
+                <div class="flex items-center justify-center gap-0.5 text-amber-400 mt-0.5">
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star-half-stroke text-[11px]"></i>
+                </div>
+            </a>
+
+            
+            <a href="#" class="flex flex-col items-center text-center group cursor-pointer">
+                <div
+                    class="tg-img-box transition-transform duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkJAvegEAGac7rpZlnEK3UNJLilhwr3jEC7HvFLqviOw&s=10"
+                        alt="Saga Slots" width="400" height="400" loading="lazy">
+                </div>
+                <p
+                    class="mt-2 text-xs md:text-sm font-semibold text-gray-800 truncate w-full group-hover:text-teal-600">
+                    Yono Rummy App</p>
+                <div class="flex items-center justify-center gap-0.5 text-amber-400 mt-0.5">
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-regular fa-star text-[11px]"></i>
+                </div>
+            </a>
+          
+            <a href="#" class="flex flex-col items-center text-center group cursor-pointer">
+                <div
+                    class="tg-img-box transition-transform duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
+                    <img src="https://playnewyonogame.com/wp-content/uploads/2026/07/SLOTS-SPIN-APK.png"
+                        alt="Saga Slots" width="400" height="400" loading="lazy">
+                </div>
+                <p
+                    class="mt-2 text-xs md:text-sm font-semibold text-gray-800 truncate w-full group-hover:text-teal-600">
+                    Slots Spin Yono Game</p>
+                <div class="flex items-center justify-center gap-0.5 text-amber-400 mt-0.5">
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-regular fa-star text-[11px]"></i>
+                </div>
+            </a>
+
+   
+            <a href="#" class="flex flex-col items-center text-center group cursor-pointer">
+                <div
+                    class="tg-img-box transition-transform duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
+                    <img src="https://diwatop.cloud/wp-content/uploads/2026/07/diwa-p.jpeg" alt="Boss Rummy" width="400"
+                        height="400" loading="lazy">
+                </div>
+                <p
+                    class="mt-2 text-xs md:text-sm font-semibold text-gray-800 truncate w-full group-hover:text-teal-600">
+                    DiwaWin Yono Game </p>
+                <div class="flex items-center justify-center gap-0.5 text-amber-400 mt-0.5">
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star-half-stroke text-[11px]"></i>
+                </div>
+            </a>
+
+         
+            <a href="#" class="flex flex-col items-center text-center group cursor-pointer">
+                <div
+                    class="tg-img-box transition-transform duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
+                    <div class="tg-ribbon tg-ribbon-right">NEW</div>
+                    <img src="https://allyonoslots.com/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-02-at-06.26.14.jpeg"
+                        alt="INR Rummy" width="400" height="400" loading="lazy">
+                </div>
+                <p
+                    class="mt-2 text-xs md:text-sm font-semibold text-gray-800 truncate w-full group-hover:text-teal-600">
+                    Club Inr Yono Apk</p>
+                <div class="flex items-center justify-center gap-0.5 text-amber-400 mt-0.5">
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star-half-stroke text-[11px]"></i>
+                </div>
+            </a>
+
+        
+            <a href="#" class="flex flex-col items-center text-center group cursor-pointer">
+                <div
+                    class="tg-img-box transition-transform duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
+                   
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3LNWWveC0XgmNGWeCYtDaemEaegjjeYXXu2w4E_xqcg&s=10"
+                        alt="INR Rummy" width="400" height="400" loading="lazy">
+                </div>
+                <p
+                    class="mt-2 text-xs md:text-sm font-semibold text-gray-800 truncate w-full group-hover:text-teal-600">
+                    Maha Games Yono App</p>
+                <div class="flex items-center justify-center gap-0.5 text-amber-400 mt-0.5">
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star-half-stroke text-[11px]"></i>
+                </div>
+            </a>
+
+       
+            <a href="#" class="flex flex-col items-center text-center group cursor-pointer">
+                <div
+                    class="tg-img-box transition-transform duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
+                    
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRQdXJKk_csQDVRYeSQpkHhqAvhTR5d8MAoF0PJldK5A&s"
+                        alt="INR Rummy" width="400" height="400" loading="lazy">
+                </div>
+                <p
+                    class="mt-2 text-xs md:text-sm font-semibold text-gray-800 truncate w-full group-hover:text-teal-600">
+                    Share slots Yono Game</p>
+                <div class="flex items-center justify-center gap-0.5 text-amber-400 mt-0.5">
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star-half-stroke text-[11px]"></i>
+                </div>
+            </a>
+
+     
+            <a href="#" class="flex flex-col items-center text-center group cursor-pointer">
+                <div
+                    class="tg-img-box transition-transform duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
+                    
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQRYezARUvQUpVW8ql7ndCO1DCIVms6iWMbM2c8CLnjw&s=10"
+                        alt="INR Rummy" width="400" height="400" loading="lazy">
+                </div>
+                <p
+                    class="mt-2 text-xs md:text-sm font-semibold text-gray-800 truncate w-full group-hover:text-teal-600">
+                    777Game Yono App</p>
+                <div class="flex items-center justify-center gap-0.5 text-amber-400 mt-0.5">
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star-half-stroke text-[11px]"></i>
+                </div>
+            </a>
+
+     
+            <a href="#" class="flex flex-col items-center text-center group cursor-pointer">
+                <div
+                    class="tg-img-box transition-transform duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
+      
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFO-YOXj-dulAYhfVqbijaHd_XP6z_YX8v5SZIFotBow&s=10"
+                        alt="INR Rummy" width="400" height="400" loading="lazy">
+                </div>
+                <p
+                    class="mt-2 text-xs md:text-sm font-semibold text-gray-800 truncate w-full group-hover:text-teal-600">
+                    Love Rummy Yono</p>
+                <div class="flex items-center justify-center gap-0.5 text-amber-400 mt-0.5">
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star-half-stroke text-[11px]"></i>
+                </div>
+            </a>
+
+
+            <a href="#" class="flex flex-col items-center text-center group cursor-pointer">
+                <div
+                    class="tg-img-box transition-transform duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
+                   
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEb1pU0z5fNDVVL3Det05c6MtOLFGj1oHcv9htFv7aKAIUQQjNllB_DEcB&s=10"
+                        alt="INR Rummy" width="400" height="400" loading="lazy">
+                </div>
+                <p
+                    class="mt-2 text-xs md:text-sm font-semibold text-gray-800 truncate w-full group-hover:text-teal-600">
+                    Diwagame Yono app</p>
+                <div class="flex items-center justify-center gap-0.5 text-amber-400 mt-0.5">
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star-half-stroke text-[11px]"></i>
+                </div>
+            </a>
+
+         
+            <a href="#" class="flex flex-col items-center text-center group cursor-pointer">
+                <div
+                    class="tg-img-box transition-transform duration-200 group-hover:-translate-y-1 group-hover:shadow-lg">
+                   
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnNq3zP2GeZiJ0wpkChv_XAEIzGzmn1dD_BreBxdtWwg&s=10"
+                        alt="INR Rummy" width="400" height="400" loading="lazy">
+                </div>
+                <p
+                    class="mt-2 text-xs md:text-sm font-semibold text-gray-800 truncate w-full group-hover:text-teal-600">
+                    INR Rummy </p>
+                <div class="flex items-center justify-center gap-0.5 text-amber-400 mt-0.5">
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star text-[11px]"></i>
+                    <i class="fa-solid fa-star-half-stroke text-[11px]"></i>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <section id="apps" class="mx-auto w-[94%] max-w-6xl rounded-2xl bg-white p-3 shadow-md md:p-5">
+
+        <div class="mb-3 flex items-center justify-between">
+            <h2 class="flex items-center gap-2 text-sm font-extrabold text-gray-800 md:text-lg">
+                <span class="text-lg">🏆</span> TOP BONUS APPS
+            </h2>
+
+            <a href="#all-apps" class="text-xs font-bold text-[#087d32]">
+                View All ›
+            </a>
+        </div>
+
+
+        <div class="grid grid-cols-3 gap-2 md:gap-4">
+
+          
+            <article
+                class="relative flex flex-col items-center rounded-xl border border-gray-200 bg-white p-2 text-center shadow-sm md:flex-row md:items-center md:gap-3 md:p-3 md:text-left">
+                <span
+                    class="absolute -left-1 -top-2 flex h-5 w-5 items-center justify-center rounded-full bg-[#f5b51b] text-[10px] font-bold text-white md:h-6 md:w-6 md:text-xs">1</span>
+
+                <img src="https://play-lh.googleusercontent.com/W-KHCJnU8d8_8gYZooozkteSh1d4UP1uhXh1KRzK1pBA9uB9NcnrgJG3tHosrziruo-DeU-Y4BdR7t4GeU-xng=w240-h480-rw"
+                    alt="Patola Rummy" class="h-12 w-12 rounded-lg object-cover md:h-16 md:w-16">
+
+                <div class="mt-2 min-w-0 md:mt-0">
+                    <h3 class="truncate text-[10px] font-bold text-gray-800 md:text-sm">Patola Rummy</h3>
+                    <p class="mt-1 text-[8px] text-gray-500 md:text-[11px]">Min. Withdraw</p>
+                    <p class="text-[10px] font-semibold text-gray-700 md:text-xs">₹100</p>
+                    <div class="mt-1 text-[9px] tracking-tighter text-[#f5b51b] md:text-xs">★★★★★</div>
+
+                    <a href="#"
+                        class="mt-2 inline-flex rounded-md bg-[#087d32] px-2 py-1 text-[9px] font-bold text-white hover:bg-[#056327] md:px-5 md:py-1.5 md:text-xs">
+                        Download
+                    </a>
+                </div>
+            </article>
+
+       
+            <article
+                class="relative flex flex-col items-center rounded-xl border border-gray-200 bg-white p-2 text-center shadow-sm md:flex-row md:items-center md:gap-3 md:p-3 md:text-left">
+                <span
+                    class="absolute -left-1 -top-2 flex h-5 w-5 items-center justify-center rounded-full bg-gray-400 text-[10px] font-bold text-white md:h-6 md:w-6 md:text-xs">2</span>
+
+                <img src="https://play-lh.googleusercontent.com/u7YuG7fMJuM4sBB-9vyTklhIZFP2-uFbVy8m_fcFnjbY7MTWvP7gpVxUiISMu9EbNPD9VeLCumUP8T_jkgk1=w240-h480-rw"
+                    alt="Spin 777" class="h-12 w-12 rounded-lg object-cover md:h-16 md:w-16">
+
+                <div class="mt-2 min-w-0 md:mt-0">
+                    <h3 class="truncate text-[10px] font-bold text-gray-800 md:text-sm">Spin 777</h3>
+                    <p class="mt-1 text-[8px] text-gray-500 md:text-[11px]">Min. Withdraw</p>
+                    <p class="text-[10px] font-semibold text-gray-700 md:text-xs">₹100</p>
+                    <div class="mt-1 text-[9px] tracking-tighter text-[#f5b51b] md:text-xs">★★★★★</div>
+
+                    <a href="#"
+                        class="mt-2 inline-flex rounded-md bg-[#087d32] px-2 py-1 text-[9px] font-bold text-white hover:bg-[#056327] md:px-5 md:py-1.5 md:text-xs">
+                        Download
+                    </a>
+                </div>
+            </article>
+
+         
+            <article
+                class="relative flex flex-col items-center rounded-xl border border-gray-200 bg-white p-2 text-center shadow-sm md:flex-row md:items-center md:gap-3 md:p-3 md:text-left">
+                <span
+                    class="absolute -left-1 -top-2 flex h-5 w-5 items-center justify-center rounded-full bg-[#b67820] text-[10px] font-bold text-white md:h-6 md:w-6 md:text-xs">3</span>
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMQgPptlYzxH9jjUW3xSbxLBQXdaMZ1b_FkfmFNT7ODwCUQwPpgIAFxBnw&s=10"
+                    alt="Top Rummy" class="h-12 w-12 rounded-lg object-cover md:h-16 md:w-16">
+
+                <div class="mt-2 min-w-0 md:mt-0">
+                    <h3 class="truncate text-[10px] font-bold text-gray-800 md:text-sm">Top Rummy</h3>
+                    <p class="mt-1 text-[8px] text-gray-500 md:text-[11px]">Min. Withdraw</p>
+                    <p class="text-[10px] font-semibold text-gray-700 md:text-xs">₹100</p>
+                    <div class="mt-1 text-[9px] tracking-tighter text-[#f5b51b] md:text-xs">★★★★★</div>
+
+                    <a href="#"
+                        class="mt-2 inline-flex rounded-md bg-[#087d32] px-2 py-1 text-[9px] font-bold text-white hover:bg-[#056327] md:px-5 md:py-1.5 md:text-xs">
+                        Download
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="mx-auto w-[94%] max-w-6xl py-6">
+
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+
+           
+            <div class="relative h-56 overflow-hidden rounded-2xl">
+
+               
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXAi5RT7mvcEZsIAFJIEMOvZjxocrrI2fIFXE5SknlsVc6qN0SRDdoWwk33dZa3qeGMQvoB9t-YKkyNRAzy4DfhnCe3I-cproqtvx0ITC0wRsOTAXPzl3BbTpzpm18nJa5dx_hNIQs3xpRF_0rV3XAPpd5cArL8s-Lk1XlbOP773J6w6IOczw5XVepLio/s1920/150943.webp"
+                    class="absolute inset-0 h-full w-full object-cover" alt="Banner">
+
+              
+                <div class="absolute inset-0 bg-black/10"></div>
+
+              
+                <div class="relative z-10 flex h-full flex-col justify-center p-6">
+                    <!-- <h2 class="text-3xl font-bold text-white">
+                    🎁 Get Daily Bonus
+                </h2>
+
+                <p class="mt-2 max-w-xs text-sm text-gray-200">
+                    Claim exclusive bonus offers and promo codes every day.
+                </p>
+
+                <a href="#"
+                    class="mt-5 w-fit rounded-lg bg-lime-400 px-6 py-2 font-bold text-black hover:bg-lime-300">
+                    Claim Now
+                </a> -->
+                </div>
+
+            </div>
+
+            <div class="relative h-56 overflow-hidden rounded-2xl">
+
+                
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqSlvFOm8us1o_az8kpm6MXuolB-Vx3fIIYkxyQGK1gldTe_H4eGuUhC4IMsPPvJVFcfWFfHrGNS3w3aCo3nkyFNitE27ObjdHqqYXT6MzTCKUemDiJ6FZCGK470IByvxfmAaK8DkBWG5oqggslVFwLhIs91GjEHQMGk-qA-L6r5JeRD07T6J58DVYpV8/s1920/150944.webp"
+                    class="absolute inset-0 h-full w-full object-cover" alt="Telegram Banner">
+
+              
+                <div class="absolute inset-0 bg-black/10"></div>
+
+             
+                <div class="relative z-10 flex h-full flex-col justify-center p-6">
+                    <!-- <h2 class="text-3xl font-bold text-white">
+                    🚀 Join Telegram
+                </h2>
+
+                <p class="mt-2 max-w-xs text-sm text-gray-200">
+                    Get new apps, bonus offers and exclusive updates instantly.
+                </p>
+
+                <a href="https://t.me/your_username"
+                    class="mt-5 w-fit rounded-lg bg-yellow-400 px-6 py-2 font-bold text-black hover:bg-yellow-300">
+                    Join Now
+                </a> -->
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    </section>
+
+
+    <section class="bg-slate-50 py-8">
+        <div class="mx-auto grid max-w-7xl gap-5 px-4 md:grid-cols-3">
+
+          
+            <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+                <h3 class="mb-4 text-lg font-bold text-slate-800">Why Choose Us?</h3>
+
+                <ul class="space-y-3 text-sm text-slate-600">
+                    <li class="flex items-center gap-2">
+                        <span
+                            class="flex h-5 w-5 items-center justify-center rounded-full bg-green-600 text-xs text-white">✓</span>
+                        100% Honest Reviews
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span
+                            class="flex h-5 w-5 items-center justify-center rounded-full bg-green-600 text-xs text-white">✓</span>
+                        Daily Updates
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span
+                            class="flex h-5 w-5 items-center justify-center rounded-full bg-green-600 text-xs text-white">✓</span>
+                        Exclusive Bonuses
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span
+                            class="flex h-5 w-5 items-center justify-center rounded-full bg-green-600 text-xs text-white">✓</span>
+                        Safe & Secure Links
+                    </li>
+                </ul>
+            </div>
+
+      
+            <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+                <h3 class="mb-3 text-lg font-bold text-slate-800">
+                    About Reviewbettingapps.Com
+                </h3>
+
+                <p class="text-sm leading-6 text-slate-600">
+                    Reviewbettingapps.Com is your trusted platform to discover and review
+                    the best Yono Games, Rummy Apps & Casino Apps. We provide genuine
+                    reviews, safe download links, and exclusive bonus offers to help you
+                    choose the right gaming app.
+                </p>
+
+                <a href="#"
+                    class="mt-5 inline-block rounded border border-green-700 px-3 py-1.5 text-xs font-semibold text-green-700 transition hover:bg-green-700 hover:text-white">
+                    Read More
                 </a>
             </div>
 
-            <img src="image/Black and White Winter Collection Fashion Facebook Post (1).png"
-                class="rounded-xl shadow-xl w-full md:w-[550px]" />
-        </div>
-    </section>
+    
+            <div class="relative overflow-hidden rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+                <div class="relative z-10 max-w-[70%]">
+                    <h3 class="mb-3 text-lg font-bold text-slate-800">Join Our Telegram</h3>
 
+                    <p class="text-sm leading-6 text-slate-600">
+                        Stay updated with latest bonus offers & new game updates.
+                    </p>
 
+                    <a href="#"
+                        class="mt-5 inline-block rounded-md bg-green-700 px-5 py-2.5 text-sm font-semibold text-white shadow transition hover:bg-green-800">
+                        Join Telegram Channel
+                    </a>
+                </div>
 
-<!-- Category Buttons Only -->
-<div class="flex justify-center gap-3 mb-10 flex-wrap">
-    <button class="bg-gray-200 text-black px-5 py-2 rounded-full hover:bg-gray-300 transition" onclick="window.location.href='hoodies.html'">
-        Hoodies
-    </button>
-
-    <button class="bg-gray-200 text-black px-5 py-2 rounded-full hover:bg-gray-300 transition" onclick="window.location.href='Denim.html'">
-        Denim Jackets
-    </button>
-
-    <button class="bg-gray-200 text-black px-5 py-2 rounded-full hover:bg-gray-300 transition">
-        Trench / Cotton Jackets
-    </button>
-</div>
-
-    <!-- Products Section -->
-    <section id="products" class="max-w-7xl mx-auto px-4 py-6">
-        <h2 class="text-3xl font-bold text-center mb-10">Trending Sweaters</h2>
-
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-            
-
-            <!-- Product 1 -->
-            <div class="bg-white border rounded-2xl shadow-lg p-4 hover:scale-105 transition">
-                <img src="https://images-cdn.ubuy.co.in/65387a8e9a174823154cd84d-tacvasen-men-39-s-winter-jacket-with.jpg" class="w-full h-[180px] md:h-[250px] object-contain object-center rounded-lg" />
-                <h3 class="text-lg font-semibold mt-3">Classic Wool Sweater</h3>
-                <p class="text-gray-600">₹999</p>
-                <a href="YOUR_AFFILIATE_LINK" target="_blank"
-                    class="block text-center bg-black text-white py-2 mt-3 rounded-full">Buy Now</a>
-            </div>
-
-            <!-- Product 2 -->
-            <div class="bg-white border rounded-2xl shadow-lg p-4 hover:scale-105 transition">
-                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/b/2/b2b2dbeTBM11BLACK1_1.jpg?tr=w-512" class="w-full h-[180px] md:h-[250px] object-contain object-center    rounded-lg" />
-                <h3 class="text-lg font-semibold mt-3">Men Stylish Sweater</h3>
-                <p class="text-gray-600">₹1199</p>
-                <a href="YOUR_AFFILIATE_LINK" target="_blank"
-                    class="block text-center bg-black text-white py-2 mt-3 rounded-full">Buy Now</a>
-            </div>
-
-            <!-- Product 3 -->
-            <div class="bg-white border rounded-2xl shadow-lg p-4 hover:scale-105 transition">
-                <img src="https://image.made-in-china.com/2f0j00ZYkcNiAPyvgn/Fox-Fur-Coat-Men-Bomber-Jacket-Winter-Warm-Jackets-with-Hood-Thickened-Outerwear-Overcoat-Winsbreakers.webp" class="w-full h-[180px] md:h-[250px] object-contain object-center rounded-lg" />
-                <h3 class="text-lg font-semibold mt-3">Warm Neck Sweater</h3>
-                <p class="text-gray-600">₹899</p>
-                <a href="YOUR_AFFILIATE_LINK" target="_blank"
-                    class="block text-center bg-black text-white py-2 mt-3 rounded-full">Buy Now</a>
-            </div>
-
-            <!-- Product 4 -->
-            <div class="bg-white border rounded-2xl shadow-lg p-4 hover:scale-105 transition">
-                <img src="https://cpimg.tistatic.com/07712501/b/4/Men-Winter-Jackets.jpg" class="w-full h-[180px] md:h-[250px] object-contain object-center rounded-lg" />
-                <h3 class="text-lg font-semibold mt-3">Winter Hoodie Style</h3>
-                <p class="text-gray-600">₹1399</p>
-                <a href="YOUR_AFFILIATE_LINK" target="_blank"
-                    class="block text-center bg-black text-white py-2 mt-3 rounded-full">Buy Now</a>
-            </div>
-
-            <div class="bg-white border rounded-2xl shadow-lg p-4 hover:scale-105 transition">
-                <img src="https://cpimg.tistatic.com/07712501/b/4/Men-Winter-Jackets.jpg" class="w-full h-[180px] md:h-[250px] object-contain object-center rounded-lg" />
-                <h3 class="text-lg font-semibold mt-3">Winter Hoodie Style</h3>
-                <p class="text-gray-600">₹1399</p>
-                <a href="YOUR_AFFILIATE_LINK" target="_blank"
-                    class="block text-center bg-black text-white py-2 mt-3 rounded-full">Buy Now</a>
+               
+                <div class="absolute right-5 top-8 text-6xl text-sky-500 rotate-[-25deg]">➤</div>
+                <div class="absolute bottom-4 right-6 text-3xl">🪙</div>
+                <div class="absolute bottom-10 right-16 text-2xl">🪙</div>
             </div>
 
         </div>
     </section>
 
-    <!-- Offer Banner -->
-    <section class="bg-black text-white py-7 sm:py-12">
-        <div
-            class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 sm:gap-6 text-center md:text-left">
-
-            <h2 class="text-xl sm:text-2xl md:text-3xl font-bold leading-tight">
-                🔥 Winter Sale – Flat 50% OFF
-            </h2>
-
-            <button class="bg-white text-black px-4 py-2 sm:px-6 sm:py-3 rounded-full text-sm sm:text-base">
-                Shop Now
-            </button>
-
-        </div>
+    <section id="home" class="mt-[11px] md:mt-[2px]">
+        <img src="baner/p1 (2).png" alt="Shoes Banner" class="h-[120px] w-full object-cover object-center md:h-[320px]">
     </section>
 
-    <!-- Video Section -->
-   <section class="max-w-7xl mx-auto px-4 py-10">
-    <div class="flex flex-col md:flex-row items-center gap-8">
-        
-        <!-- Text Side -->
-        <div class="w-full md:w-1/2 text-center md:text-left">
-            <h2 class="text-3xl font-bold mb-3">Winter Collection</h2>
-            <p class="text-gray-600 text-lg">
-                Discover premium winter wear with stylish designs and warm comfort for your daily fashion needs.
-            </p>
-        </div>
-        <!-- Video -->
-        <div class="w-full md:w-1/2 flex justify-center">
-            <video class="w-full h-[190px] md:h-[320px] rounded-xl shadow-lg"
-                muted playsinline loop autoplay preload>
-                <source src="video/Blue White Winter Collection Promotion Video.mp4" type="video/mp4" />
-            </video>
-        </div>
-    </div>
-</section>
 
+    <footer class="mt-10 border-t border-[#315b37] bg-[#04140a] text-white">
 
-    <!-- Footer -->
-    <footer class="py-8 text-center text-gray-600">
-        <p>© 2025 Winter Sweater Affiliate Store</p>
+        <div class="mx-auto max-w-7xl px-5 py-8 md:px-8">
+            <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+              
+                <div>
+                    <a href="/" class="flex items-center gap-2">
+                        <img src="baner/p1 (1).png" alt="Review Betting Apps"
+                            class="h-11 w-11 rounded-full object-contain">
+
+                        <div>
+                            <h2 class="text-sm font-extrabold">
+                                REVIEWBETTING<span class="text-[#e8ad22]">APPS</span>
+                            </h2>
+                            <p class="text-[8px] font-semibold text-gray-300">
+                                YONO GAMES &amp; RUMMY APPS REVIEW
+                            </p>
+                        </div>
+                    </a>
+
+                    <p class="mt-4 text-xs leading-6 text-gray-300">
+                        Your trusted platform to find and review the Best Yono Games,
+                        Rummy Apps, Slots &amp; Casino Games.
+                    </p>
+
+                  
+                    <div class="mt-5 flex gap-3">
+                        <a href="#"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-[#229ED9] text-white transition hover:scale-110">
+                            <i class="fa-brands fa-telegram text-lg"></i>
+                        </a>
+
+                        <a href="#"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-[#1877F2] text-white transition hover:scale-110">
+                            <i class="fa-brands fa-facebook-f text-lg"></i>
+                        </a>
+
+                        <a href="#"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-[#FF0000] text-white transition hover:scale-110">
+                            <i class="fa-brands fa-youtube text-lg"></i>
+                        </a>
+
+                        <a href="#"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white transition hover:scale-110">
+                            <i class="fa-brands fa-instagram text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="mb-4 text-sm font-bold text-[#e8ad22]">
+                        QUICK LINKS
+                    </h3>
+
+                    <ul class="space-y-3 text-sm text-gray-300">
+                        <li><a href="#home" class="hover:text-[#e8ad22]">Home</a></li>
+                        <li><a href="#apps" class="hover:text-[#e8ad22]">All Games</a></li>
+                        <li><a href="#yono" class="hover:text-[#e8ad22]">Yono Games</a></li>
+                        <li><a href="#rummy" class="hover:text-[#e8ad22]">Rummy Apps</a></li>
+                        <li><a href="#slots" class="hover:text-[#e8ad22]">Slots Games</a></li>
+                    </ul>
+                </div>
+
+              
+                <div>
+                    <h3 class="mb-4 text-sm font-bold text-[#e8ad22]">
+                        INFORMATION
+                    </h3>
+
+                    <ul class="space-y-3 text-sm text-gray-300">
+                        <li><a href="#about" class="hover:text-[#e8ad22]">About Us</a></li>
+                        <li><a href="#contact" class="hover:text-[#e8ad22]">Contact Us</a></li>
+                        <li><a href="#disclaimer" class="hover:text-[#e8ad22]">Disclaimer</a></li>
+                        <li><a href="#privacy" class="hover:text-[#e8ad22]">Privacy Policy</a></li>
+                        <li><a href="#terms" class="hover:text-[#e8ad22]">Terms &amp; Conditions</a></li>
+                    </ul>
+                </div>
+
+               
+                <div>
+                    <div
+                        class="flex h-12 w-12 items-center justify-center rounded-full border-2 border-red-500 text-lg font-bold text-red-400">
+                        18+
+                    </div>
+
+                    <p class="mt-4 text-sm leading-6 text-gray-300">
+                        Play responsibly. This website is not affiliated with any illegal gaming platform.
+                        <br>
+                        <span class="font-semibold text-red-400">18+ Only</span>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+      
+        <div class="border-t border-[#315b37] py-4 text-center text-xs text-gray-400">
+            © 2026 <span class="text-[#e8ad22] font-semibold">ReviewBettingApps</span>.
+            All Rights Reserved.
+        </div>
+
     </footer>
 
-    <!-- AOS -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
     <script>
-        AOS.init();
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        const slides = document.getElementById("slider");
+        const totalSlides = 3;
+        let current = 0;
+
+        setInterval(() => {
+            current = (current + 1) % totalSlides;
+            slides.style.transform = `translateX(-${current * 100}%)`;
+        }, 3000);
+
+
     </script>
 
 </body>
